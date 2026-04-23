@@ -1,0 +1,138 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f0f0f,#1e1e1e);
+    color:#fff;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(135deg,#ff7b00,#ff3c00);
+    text-align:center;
+    padding:50px 20px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.4);
+}
+
+.logo{
+    font-size:65px;
+    margin-bottom:10px;
+}
+
+header h1{
+    font-size:52px;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+header p{
+    font-size:18px;
+    margin-top:10px;
+    opacity:0.9;
+}
+
+/* CONTAINER */
+main{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+    padding:50px 0;
+}
+
+/* TITULOS */
+section{
+    margin-bottom:70px;
+}
+
+section h2{
+    font-size:34px;
+    color:#ff9900;
+    margin-bottom:25px;
+    border-left:6px solid #ff6600;
+    padding-left:15px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+/* CARD */
+.card{
+    background:#ffffff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 12px 35px rgba(0,0,0,0.25);
+    transition:0.35s ease;
+    color:#111;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 20px 40px rgba(255,120,0,0.35);
+}
+
+/* IMAGEM */
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+/* TEXTO */
+.card h3{
+    font-size:24px;
+    padding:18px 18px 8px;
+}
+
+.card span{
+    display:block;
+    padding:0 18px;
+    color:#ff4d00;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* BOTÃO */
+.card button{
+    margin:18px;
+    width:calc(100% - 36px);
+    border:none;
+    padding:14px;
+    border-radius:12px;
+    background:linear-gradient(135deg,#ff9900,#ff4d00);
+    color:#fff;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.card button:hover{
+    transform:scale(1.04);
+    filter:brightness(1.1);
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+
+    header h1{
+        font-size:38px;
+    }
+
+    section h2{
+        font-size:28px;
+    }
+
+    .card img{
+        height:190px;
+    }
+
+}
